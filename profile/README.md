@@ -118,6 +118,16 @@ Easy to pick up, hard to put down, and made with care from the first pixel to th
     </td>
   </tr>
   <tr>
+    <td width="96" valign="top">
+      <img src="./assets/water-cat-icon.png" alt="Water Cat app icon" width="80" />
+    </td>
+    <td valign="top">
+      <b>Water Cat</b> · Water tracker · Android<br />
+      <sub>Coming soon to Google Play</sub>
+      <p>A drink water reminder with a cat that fills up with every sip. Set your daily water goal, log 16 kinds of drinks, get gentle reminders, and collect 69 cute friends on the days you reach your goal. Your water log stays on your phone.</p>
+    </td>
+  </tr>
+  <tr>
     <td width="96" align="center" valign="top">
       <h3>＋</h3>
     </td>
