@@ -128,6 +128,16 @@ Easy to pick up, hard to put down, and made with care from the first pixel to th
     </td>
   </tr>
   <tr>
+    <td width="96" valign="top">
+      <img src="./assets/kudu-quest-icon.png" alt="Kudu Quest app icon" width="80" />
+    </td>
+    <td valign="top">
+      <b>Kudu Quest</b> · Flag quiz &amp; geography · Android<br />
+      <sub>Coming soon to Google Play</sub>
+      <p>Travel the world with Kudo the kudu: guess the flags, capitals and country shapes of all 197 countries across five worlds and 42 levels, fill a passport with stamps and keep a daily quest streak. Works offline.</p>
+    </td>
+  </tr>
+  <tr>
     <td width="96" align="center" valign="top">
       <h3>＋</h3>
     </td>
