@@ -148,6 +148,16 @@ Easy to pick up, hard to put down, and made with care from the first pixel to th
     </td>
   </tr>
   <tr>
+    <td width="96" valign="top">
+      <img src="./assets/postcard-words-icon.png" alt="Postcard Words app icon" width="80" />
+    </td>
+    <td valign="top">
+      <b>Postcard Words</b> · Word puzzle · Android<br />
+      <sub>Coming soon to Google Play</sub>
+      <p>Swipe the letters, fill a small crossword and collect a postcard from every place you visit with Polo, a pelican postman. 2,000 levels each in English, French and Arabic, a daily puzzle, no timer and no lives. Works offline.</p>
+    </td>
+  </tr>
+  <tr>
     <td width="96" align="center" valign="top">
       <h3>＋</h3>
     </td>
