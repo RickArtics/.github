@@ -143,7 +143,7 @@ Easy to pick up, hard to put down, and made with care from the first pixel to th
     </td>
     <td valign="top">
       <b>Tatsu Mahjong</b> · Mahjong solitaire · Android<br />
-      <sub>Coming soon to Google Play</sub>
+      <sub>Out now on <a href="https://play.google.com/store/apps/details?id=com.rickartics.tatsumahjong">Google Play</a></sub>
       <p>Match pairs of tiles by moonlight with Tatsu, a little orange dragon who loves tea and mahjong. A four-slot tray adds a twist, every board can be solved, and there is no timer: just a daily puzzle and an old town to light up, lantern by lantern. Works offline, in seven languages.</p>
     </td>
   </tr>
